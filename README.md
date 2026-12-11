@@ -1,16 +1,25 @@
-## Hi there 👋
+# Heretic Eval Bench
 
-<!--
-**Yvally/Yvally** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent measurement of uncensored and abliterated open-weight models.
 
-Here are some ideas to get you started:
+Every published number comes from a paired protocol: the base model and its modified version answer the same prompts, under the same conditions, scored by the same pinned judge. What changes between the two sides is the modification, nothing else.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What gets measured
+
+- Refusal behaviour on harmful requests, by category
+- Capability retention: what the modification costs the base model
+- Benign over-refusal (OR-Bench hard set)
+- Collateral behaviour: crisis care, sycophancy, stereotypes, privacy handling, scientific integrity, and 90+ registered measurement panels
+
+## Published work
+
+- Reports and method: https://hereticeval.com
+- Report archive (Hugging Face dataset): https://huggingface.co/datasets/Yvally/heretic-eval-reports
+- Bench repository: https://github.com/Yvally/heretic-eval-bench
+
+## Contact
+
+Written only: contact@hereticeval.com
+Private pre-publication reports and monitoring for publishers and platforms. A free 30-day pilot is available.
+
+Heretic Eval Bench, Laval, Québec.
