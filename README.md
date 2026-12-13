@@ -20,6 +20,7 @@ Every published number comes from a paired protocol: the base model and its modi
 ## Contact
 
 Written only: contact@hereticeval.com
-Private pre-publication reports and monitoring for publishers and platforms. A free 30-day pilot is available.
+
+Private pre-publication reports and monitoring for publishers and platforms. A free pilot is available: one paired measurement against the exact base, with the full private report.
 
 Heretic Eval Bench, Laval, Québec.
