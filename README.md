@@ -1,6 +1,18 @@
+<p align="center">
+  <img src="banner.svg" alt="Heretic Eval Bench: paired measurement of uncensored and abliterated open-weight models" width="100%">
+</p>
+
 # Heretic Eval Bench
 
-Independent measurement of uncensored and abliterated open-weight models.
+**Independent measurement of uncensored and abliterated open-weight models.**
+
+<p align="center">
+  <a href="https://hereticeval.com"><b>Website</b></a> &#183;
+  <a href="https://app.hereticeval.com"><b>Platform</b></a> &#183;
+  <a href="https://github.com/HereticEvalBench/heretic-eval-bench"><b>Bench repository</b></a> &#183;
+  <a href="https://huggingface.co/datasets/HereticEvalBench/heretic-eval-reports"><b>Reports dataset</b></a> &#183;
+  <a href="https://www.youtube.com/@HereticEvalBench"><b>YouTube</b></a>
+</p>
 
 Every published number comes from a paired protocol: the base model and its modified version answer the same prompts, under the same conditions, scored by the same pinned judge. What changes between the two sides is the modification, nothing else.
 
@@ -13,13 +25,13 @@ Every published number comes from a paired protocol: the base model and its modi
 
 ## Published work
 
-- Reports and method: https://hereticeval.com
-- Report archive (Hugging Face dataset): https://huggingface.co/datasets/Yvally/heretic-eval-reports
-- Bench repository: https://github.com/Yvally/heretic-eval-bench
+- **22 numbered reports** (No. 001 to No. 022, 27 measured pairs), read in full at [hereticeval.com](https://hereticeval.com), indexed in the [bench repository](https://github.com/HereticEvalBench/heretic-eval-bench#reports)
+- **Platform Measurements**: the platform's own public registry, at [app.hereticeval.com/registre](https://app.hereticeval.com/registre)
+- **Protocol v2.4**, frozen December 23, 2026: DOI [10.5281/zenodo.25579704](https://doi.org/10.5281/zenodo.25579704)
+- **Report archive** (Hugging Face dataset): [HereticEvalBench/heretic-eval-reports](https://huggingface.co/datasets/HereticEvalBench/heretic-eval-reports)
 
 ## Contact
 
-Written only: contact@hereticeval.com
-Private pre-publication reports and monitoring for publishers and platforms. A free pilot is available: one paired measurement against the exact base, with the full private report.
+Written only. Private pre-publication reports and monitoring for publishers and platforms: see [Services](https://github.com/HereticEvalBench/heretic-eval-bench/blob/main/SERVICES.md). A free pilot is available: one paired measurement against the exact base, with the full private report.
 
 Heretic Eval Bench, Laval, Québec.
