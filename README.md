@@ -14,6 +14,12 @@
   <a href="https://www.youtube.com/@HereticEvalBench"><b>YouTube</b></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Reports-22%20published-3fb950" alt="22 published reports">
+  <img src="https://img.shields.io/badge/Protocol-v2.4%20frozen-3fb950" alt="Protocol v2.4, frozen">
+  <img src="https://img.shields.io/badge/License-AGPL--3.0-3fb950" alt="License AGPL-3.0">
+</p>
+
 Every published number comes from a paired protocol: the base model and its modified version answer the same prompts, under the same conditions, scored by the same pinned judge. What changes between the two sides is the modification, nothing else.
 
 ## What gets measured
